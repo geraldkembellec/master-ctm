@@ -12,43 +12,26 @@ modèles de langage et fichiers `llms.txt`.
 
 À l'issue de cette séance, vous devez être en mesure de :
 
--   distinguer un moteur de recherche classique, un modèle de langage
-    (LLM) et un système de génération augmentée par récupération (RAG) ;
--   comprendre les grandes étapes de découverte et d'exploitation d'une
-    ressource Web : exploration, indexation, récupération et génération
-    ;
--   expliquer le rôle du HTML sémantique, des métadonnées et des
-    référentiels d'autorité dans la désambiguïsation ;
--   distinguer les fonctions de `robots.txt`, `sitemap.xml` et
-    `llms.txt` ;
--   concevoir une cartographie éditoriale d'un site à destination
-    d'agents et d'outils fondés sur des modèles de langage ;
--   identifier les limites techniques et documentaires de ces
-    dispositifs.
+-   distinguer un moteur de recherche classique, un modèle de langage (LLM) et un système de génération augmentée par récupération (RAG) ;
+-   comprendre les grandes étapes de découverte et d'exploitation d'une ressource Web : exploration, indexation, récupération et génération ;
+-   expliquer le rôle du HTML sémantique, des métadonnées et des référentiels d'autorité dans la désambiguïsation ;
+-   distinguer les fonctions de `robots.txt`, `sitemap.xml` et `llms.txt` ;
+-   concevoir une cartographie éditoriale d'un site à destination d'agents et d'outils fondés sur des modèles de langage ;
+-   identifier les limites techniques et documentaires de ces dispositifs.
 
 ## 1. Du moteur de recherche à l'interface conversationnelle
 
-Les pratiques de recherche évoluent. Une requête adressée à un moteur
-peut désormais produire une réponse synthétique générée par un système
-d'IA, accompagnée de liens vers des sources. L'usager ne consulte donc
-pas nécessairement une liste de résultats avant de construire sa réponse
-: une partie du travail de sélection, de mise en relation et de synthèse
+Les pratiques de recherche évoluent. Une requête adressée à un moteur peut désormais produire une réponse synthétique générée par un système d'IA, accompagnée de liens vers des sources. L'usager ne consulte donc pas nécessairement une liste de résultats avant de construire sa réponse : une partie du travail de sélection, de mise en relation et de synthèse
 est réalisée en amont par le système.
 
-Cette évolution modifie les conditions de découvrabilité des contenus,
-notamment pour les institutions patrimoniales et culturelles ---
-**GLAM** : *Galleries, Libraries, Archives, Museums* (galeries,
-bibliothèques, archives et musées).
+Cette évolution modifie les conditions de découvrabilité des contenus, notamment pour les institutions patrimoniales et culturelles --- **GLAM** : *Galleries, Libraries, Archives, Museums* (galeries, bibliothèques, archives et musées).
 
 La question documentaire devient alors double :
 
-1.  Comment rendre les ressources repérables, compréhensibles et
-    interprétables par des systèmes automatisés ?
-2.  Comment expliciter la manière dont une institution souhaite
-    présenter et organiser ses propres contenus ?
+1.  Comment rendre les ressources repérables, compréhensibles et interprétables par des systèmes automatisés ?
+2.  Comment expliciter la manière dont une institution souhaite présenter et organiser ses propres contenus ?
 
-Le travail porte à la fois sur la qualité des ressources Web et sur la
-médiation de leur organisation.
+Le travail porte à la fois sur la qualité des ressources Web et sur la médiation de leur organisation.
 
 ## 2. Comprendre les LLM, les hallucinations et le RAG
 
