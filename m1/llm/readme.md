@@ -693,32 +693,13 @@ statistiques. La comparaison porte sur la réception et l'interprétation des r�
 
 La découvrabilité des contenus par les systèmes automatisés dépend de plusieurs couches complémentaires.
 
-  -----------------------------------------------------------------------
-  Couche                  Travail documentaire ou Exemple
-                          technique               
-  ----------------------- ----------------------- -----------------------
-  Structure des contenus  Organiser les pages et  HTML sémantique, titres
-                          expliciter leur         hiérarchisés, liens.
-                          structure.              
-
-  Description des         Décrire les entités,    Schema.org, JSON-LD,
-  ressources              les œuvres, les         Microdata, RDFa.
-                          personnes et les        
-                          événements.             
-
-  Désambiguïsation        Relier les entités à    Wikidata, VIAF, IdRef,
-                          des identifiants et     BnF.
-                          référentiels.           
-
-  Cartographie éditoriale Présenter les rubriques `llms.txt`,
-                          et les ressources       documentation
-                          prioritaires du site.   éditoriale.
-
-  Qualité et maintenance  Contrôler les liens,    Vérification
-                          les contenus, les       périodique, gouvernance
-                          métadonnées et les      documentaire.
-                          mises à jour.           
-  -----------------------------------------------------------------------
+| Couche | Travail documentaire ou technique | Exemple |
+|---|---|---|
+| Structure des contenus | Organiser les pages et expliciter leur structure. | HTML sémantique, titres hiérarchisés, liens. |
+| Description des ressources | Décrire les entités, les œuvres, les personnes et les événements. | Schema.org, JSON-LD, Microdata, RDFa. |
+| Désambiguïsation | Relier les entités à des identifiants et référentiels. | Wikidata, VIAF, IdRef, BnF. |
+| Cartographie éditoriale | Présenter les rubriques et les ressources prioritaires du site. | `llms.txt`, documentation éditoriale. |
+| Qualité et maintenance | Contrôler les liens, les contenus, les métadonnées et les mises à jour. | Vérification périodique, gouvernance documentaire. |
 
 Le rôle des professionnels de l'information se situe à l'intersection de
 la documentation, de l'éditorial, de la structuration des données et de
@@ -736,30 +717,17 @@ ne s'y substitue pas.
 
 ## 12. À retenir
 
--   Un LLM génère du texte à partir de régularités apprises ; la
-    fluidité ne garantit pas la vérité.
--   Le RAG apporte des documents ou passages au contexte du modèle, sans
-    garantir leur fiabilité ni leur interprétation.
--   Exploration, indexation, récupération et génération désignent des
-    opérations distinctes.
--   Le HTML sémantique, les métadonnées structurées et les référentiels
-    d'autorité contribuent à rendre les ressources compréhensibles et
-    désambiguïsables.
--   SEO et GEO sont des approches complémentaires, dont les résultats ne
-    sont jamais garantis par un seul fichier.
--   `robots.txt` donne des consignes aux robots conformes ; il ne
-    protège pas un contenu.
+-   Un LLM génère du texte à partir de régularités apprises ; la fluidité ne garantit pas la vérité.
+-   Le RAG apporte des documents ou passages au contexte du modèle, sans garantir leur fiabilité ni leur interprétation.
+-   Exploration, indexation, récupération et génération désignent des opérations distinctes.
+-   Le HTML sémantique, les métadonnées structurées et les référentiels d'autorité contribuent à rendre les ressources compréhensibles et désambiguïsables.
+-   SEO et GEO sont des approches complémentaires, dont les résultats ne sont jamais garantis par un seul fichier.
+-   `robots.txt` donne des consignes aux robots conformes ; il ne protège pas un contenu.
 -   `sitemap.xml` signale des URL ; il ne garantit pas leur indexation.
--   `llms.txt` est une proposition de cartographie éditoriale destinée à
-    faciliter le travail de certains agents et modèles de langage ; ce
-    n'est pas une norme W3C ou IETF.
--   La création et la maintenance d'une cartographie documentaire
-    supposent une expertise humaine.
--   L'histoire d'Enigma est collective : les travaux polonais ont
-    précédé et rendu possibles une partie des avancées britanniques
-    auxquelles Turing a contribué.
--   La Pythie doit être replacée dans le contexte religieux et
-    institutionnel du sanctuaire de Delphes.
+-   `llms.txt` est une proposition de cartographie éditoriale destinée à faciliter le travail de certains agents et modèles de langage ; ce n'est pas une norme W3C ou IETF.
+-   La création et la maintenance d'une cartographie documentaire supposent une expertise humaine.
+-   L'histoire d'Enigma est collective : les travaux polonais ont précédé et rendu possibles une partie des avancées britanniques auxquelles Turing a contribué.
+-   La Pythie doit être replacée dans le contexte religieux et institutionnel du sanctuaire de Delphes.
 
 ## 13. Exercice d'application : concevoir un `llms.txt`
 
@@ -814,54 +782,14 @@ Courte description du site, de ses publics et des types de ressources proposés.
   : présentation des personnes et de leurs fonctions.
 ```
 
-### Critères d'évaluation
-
-  ------------------------------------------------------------------------
-  Critère               Attendus                                    Points
-  --------------------- --------------------- ----------------------------
-  Compréhension du site La mission, le                                   3
-                        périmètre et les      
-                        publics sont          
-                        clairement présentés. 
-
-  Sélection             Les ressources                                   3
-  documentaire          retenues sont         
-                        pertinentes et        
-                        représentatives.      
-
-  Organisation          Les rubriques sont                               3
-                        cohérentes et         
-                        hiérarchisées.        
-
-  Qualité des           Les descriptions sont                            3
-  descriptions          précises,             
-                        informatives et sans  
-                        ambiguïté inutile.    
-
-  Qualité technique     Markdown valide, URL                             3
-                        absolues et liens     
-                        fonctionnels.         
-
-  Cohérence éditoriale  Le fichier restitue                              3
-                        fidèlement l'identité 
-                        et l'organisation du  
-                        site.                 
-
-  **Total**                                                         **18**
-  ------------------------------------------------------------------------
-
 ### Questions de recul
 
--   Quelles ressources avez-vous choisi de mettre en avant, et pourquoi
-    ?
+-   Quelles ressources mettre en avant, et pourquoi ?
 -   Quels contenus ou rubriques avez-vous volontairement écartés ?
 -   Certaines appellations du site sont-elles ambiguës ?
--   Quels identifiants ou référentiels pourraient contribuer à
-    désambiguïser les personnes, lieux ou œuvres mentionnés ?
--   Comment le fichier devra-t-il être maintenu lorsque le site évoluera
-    ?
--   Quelles limites subsistent, même si le fichier est correctement
-    rédigé et accessible ?
+-   Quels identifiants ou référentiels pourraient contribuer à désambiguïser les personnes, lieux ou œuvres mentionnés ?
+-   Comment le fichier devra-t-il être maintenu lorsque le site évoluera ?
+-   Quelles limites subsistent, même si le fichier est correctement rédigé et accessible ?
 
 ------------------------------------------------------------------------
 
@@ -869,44 +797,30 @@ Courte description du site, de ses publics et des types de ressources proposés.
 
 ### Modèles de langage et RAG
 
--   Lewis, Patrick et al. (2020). "Retrieval-Augmented Generation for
-    Knowledge-Intensive NLP Tasks." *Advances in Neural Information
-    Processing Systems*. [Article](https://arxiv.org/abs/2005.11401).
+-   Lewis, Patrick et al. (2020). "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks." *Advances in Neural Information Processing Systems*. [Article](https://arxiv.org/abs/2005.11401).
 
 ### SEO, robots et sitemaps
 
--   Google Search Central. [Introduction aux fichiers
-    robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
--   Google Search Central. [Créer et envoyer un
-    sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview).
--   Sitemaps.org. [Protocole
-    Sitemap](https://www.sitemaps.org/protocol.html).
+-   Google Search Central. [Introduction aux fichiers robots.txt](https://developers.google.com/search/docs/crawling-indexing/robots/intro).
+-   Google Search Central. [Créer et envoyer un sitemap](https://developers.google.com/search/docs/crawling-indexing/sitemaps/overview).
+-   Sitemaps.org. [Protocole Sitemap](https://www.sitemaps.org/protocol.html).
 
 ### Proposition `llms.txt`
 
--   Jeremy Howard. [The /llms.txt file](https://llmstxt.org/).
-    Proposition publiée le 3 septembre 2024 ; version 2 modifiée le 10
-    août 2026.
--   Référentiel de la proposition. [Dépôt GitHub
-    AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt).
+-   Jeremy Howard. [The /llms.txt file](https://llmstxt.org/). Proposition publiée le 3 septembre 2024 ; version 2 modifiée le 10 août 2026.
+-   Référentiel de la proposition. [Dépôt GitHub AnswerDotAI/llms-txt](https://github.com/AnswerDotAI/llms-txt).
 
 ### Histoire de l'informatique et de la cryptanalyse
 
--   Alan Turing. "On Computable Numbers, with an Application to the
-    Entscheidungsproblem" (1936).
+-   Alan Turing. "*On Computable Numbers, with an Application to the
+    Entscheidungsproblem*" (1936).
 -   Alan Turing. "Computing Machinery and Intelligence" (1950).
--   The Alan Turing Internet Scrapbook. [Documents sur le décryptement
-    d'Enigma](https://www.turing.org.uk/sources/nov39.html).
--   National Archives and Records Administration (États-Unis). Lee A.
-    Gladwin, "Alan Turing, Enigma, and the Breaking of German Machine
-    Ciphers in World War II." [Article
-    PDF](https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf).
--   Agence polonaise de renseignement. [Enigma
-    decryption](https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html).
+-   The Alan Turing Internet Scrapbook. [Documents sur le décryptement d'Enigma](https://www.turing.org.uk/sources/nov39.html).
+-   National Archives and Records Administration (États-Unis). Lee A. Gladwin, "Alan Turing, Enigma, and the Breaking of German Machine Ciphers in World War II." [Article PDF](https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf).
+-   Agence polonaise de renseignement. [Enigma decryption](https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html).
 
 ### Delphes
 
--   Ministère grec de la Culture. [Site archéologique de
-    Delphes](https://delphi.culture.gr/).
+-   Ministère grec de la Culture. [Site archéologique de Delphes](https://delphi.culture.gr/).
 
 ------------------------------------------------------------------------
