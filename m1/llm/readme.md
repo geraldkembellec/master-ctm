@@ -124,42 +124,22 @@ Constitution du contexte
 Réponse générée
 ```
 
-Le RAG peut améliorer l'ancrage documentaire d'une réponse, notamment en
-donnant accès à des contenus récents ou spécialisés. Il ne garantit
-cependant ni la pertinence des documents récupérés, ni leur fiabilité,
-ni la qualité de leur interprétation. Une source erronée, un passage mal
-sélectionné ou une mauvaise compréhension peuvent toujours conduire à
+Le RAG peut améliorer l'ancrage documentaire d'une réponse, notamment en donnant accès à des contenus récents ou spécialisés. Il ne garantit cependant ni la pertinence des documents récupérés, ni leur fiabilité, ni la qualité de leur interprétation. Une source erronée, un passage mal sélectionné ou une mauvaise compréhension peuvent toujours conduire à
 une réponse incorrecte.
 
-**À retenir :** le RAG améliore potentiellement l'accès aux sources ; il
-ne transforme pas automatiquement le modèle en dispositif de
-vérification des faits.
+**À retenir :** le RAG améliore potentiellement l'accès aux sources ; il ne transforme pas automatiquement le modèle en dispositif de vérification des faits.
 
 ## 3. De la découverte d'une page à la génération d'une réponse
 
 Plusieurs opérations doivent être distinguées.
 
-  -----------------------------------------------------------------------
-  Opération               Fonction                Question principale
-  ----------------------- ----------------------- -----------------------
-  Exploration             Un robot parcourt des   Quelles pages le robot
-  (*crawling*)            URL et récupère des     peut-il découvrir et
-                          ressources accessibles. consulter ?
+| Opération | Fonction | Question principale |
+|---|---|---|
+| Exploration (*crawling*) | Un robot parcourt des URL et récupère des ressources accessibles. | Quelles pages le robot peut-il découvrir et consulter ? |
+| Indexation | Le système analyse, organise et conserve des représentations des contenus. | Que retient le système de la ressource ? |
+| Récupération (*retrieval*) | Le système sélectionne des contenus en fonction d’une requête ou d’un besoin. | Quels documents ou passages sont pertinents ici ? |
+| Génération | Le modèle produit une réponse à partir du contexte disponible. | Comment formuler une réponse cohérente et utile ? |
 
-  Indexation              Le système analyse,     Que retient le système
-                          organise et conserve    de la ressource ?
-                          des représentations des 
-                          contenus.               
-
-  Récupération            Le système sélectionne  Quels documents ou
-  (*retrieval*)           des contenus en         passages sont
-                          fonction d'une requête  pertinents ici ?
-                          ou d'un besoin.         
-
-  Génération              Le modèle produit une   Comment formuler une
-                          réponse à partir du     réponse cohérente et
-                          contexte disponible.    utile ?
-  -----------------------------------------------------------------------
 
 Ces étapes ne sont pas systématiquement réalisées par un seul composant
 ni dans un ordre identique. Un moteur de recherche, un assistant
@@ -755,46 +735,25 @@ plutôt que d'une invention individuelle attribuée à Turing.
 
 ### 9.3. Les machines à oracle
 
-Dans les travaux théoriques de Turing, la notion de **machine à oracle**
-apparaît dans le cadre de la calculabilité. Une machine à oracle est un
-modèle abstrait doté d'un accès à un oracle, c'est-à-dire à une source
-qui fournit des réponses à certaines questions, sans que le
-fonctionnement interne de cette source soit nécessairement modélisé.
+Dans les travaux théoriques de Turing, la notion de **machine à oracle** apparaît dans le cadre de la calculabilité. Une machine à oracle est un modèle abstrait doté d'un accès à un oracle, c'est-à-dire à une source qui fournit des réponses à certaines questions, sans que le fonctionnement interne de cette source soit nécessairement modélisé.
 
-Cette notion mathématique ne doit pas être confondue avec un assistant
-conversationnel, un moteur de recherche ou un système RAG. La
-comparaison peut être utilisée comme analogie pédagogique --- un système
-peut solliciter une ressource extérieure --- mais elle ne constitue pas
-une équivalence technique.
+Cette notion mathématique ne doit pas être confondue avec un assistant conversationnel, un moteur de recherche ou un système RAG. La comparaison peut être utilisée comme analogie pédagogique --- un système peut solliciter une ressource extérieure --- mais elle ne constitue pas une équivalence technique.
 
 ## 10. Repères historiques : la Pythie et l'oracle de Delphes
 
-Dans la Grèce antique, le sanctuaire d'Apollon à **Delphes** accueillait
-un oracle dont les réponses étaient délivrées par la **Pythie**,
-prêtresse du dieu.
+Dans la Grèce antique, le sanctuaire d'Apollon à **Delphes** accueillait un oracle dont les réponses étaient délivrées par la **Pythie**, prêtresse du dieu.
 
 L'oracle occupait une place religieuse, sociale et politique importante.
-Des individus et des cités consultaient le sanctuaire sur des questions
-personnelles ou collectives. Les réponses étaient souvent formulées de
-manière énigmatique et nécessitaient une interprétation.
+Des individus et des cités consultaient le sanctuaire sur des questions personnelles ou collectives. Les réponses étaient souvent formulées de manière énigmatique et nécessitaient une interprétation.
 
-Il faut éviter de réduire la Pythie à une figure de vieille femme
-délirante. Elle était une officiant institutionnelle au sein d'un
-sanctuaire majeur du monde grec. Les modalités précises de son état
-rituel et de la production des réponses font l'objet de discussions
-historiques.
+La Pythie était une officiante institutionnelle au sein d'un sanctuaire majeur du monde grec. Les modalités précises de son état rituel et de la production des réponses font l'objet de discussions historiques.
 
-L'analogie avec les systèmes d'IA doit rester prudente. Une réponse
-ambiguë peut appeler une interprétation ; toutefois, l'oracle antique
-s'inscrivait dans un dispositif religieux et politique, tandis qu'un LLM
-repose sur une architecture computationnelle et des mécanismes
-statistiques. La comparaison porte sur la réception et l'interprétation
-des réponses, pas sur l'identité des mécanismes.
+L'analogie avec les systèmes d'IA doit rester prudente. Une réponse ambiguë peut appeler une interprétation ; toutefois, l'oracle antique s'inscrivait dans un dispositif religieux et politique, tandis qu'un LLM repose sur une architecture computationnelle et des mécanismes
+statistiques. La comparaison porte sur la réception et l'interprétation des réponses, pas sur l'identité des mécanismes.
 
 ## 11. Le rôle de l'expertise documentaire
 
-La découvrabilité des contenus par les systèmes automatisés dépend de
-plusieurs couches complémentaires.
+La découvrabilité des contenus par les systèmes automatisés dépend de plusieurs couches complémentaires.
 
   -----------------------------------------------------------------------
   Couche                  Travail documentaire ou Exemple
