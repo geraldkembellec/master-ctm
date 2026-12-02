@@ -344,32 +344,13 @@ Les leviers documentaires et éditoriaux peuvent inclure :
     fichier `llms.txt`.
 
 ### 5.3. Comparaison synthétique
-
-  -----------------------------------------------------------------------
-  Dimension               SEO                     GEO
-  ----------------------- ----------------------- -----------------------
-  Finalité principale     Améliorer la visibilité Favoriser la
-                          dans les moteurs de     compréhension et la
-                          recherche.              mobilisation des
-                                                  contenus par des
-                                                  systèmes génératifs.
-
-  Résultat recherché      Présence dans les       Présence, mention,
-                          résultats et trafic     citation ou utilisation
-                          vers les pages.         des contenus dans une
-                                                  réponse générée.
-
-  Leviers                 Architecture, contenus, Clarté documentaire,
-                          liens, performances,    structuration,
-                          indexabilité,           autorité, contenus
-                          métadonnées.            accessibles, contexte
-                                                  exploitable.
-
-  Mesure                  Positionnement,         Mentions, citations,
-                          impressions, clics,     visibilité dans les
-                          trafic, indexation.     réponses, qualité des
-                                                  références et tests
-                                                  comparatifs.
+| Dimension | SEO | GEO |
+|---|---|---|
+| Finalité principale | Améliorer la visibilité dans les moteurs de recherche. | Favoriser la compréhension et la mobilisation des contenus par des systèmes génératifs. |
+| Résultat recherché | Présence dans les résultats et trafic vers les pages. | Présence, mention, citation ou utilisation des contenus dans une réponse générée. |
+| Leviers | Architecture, contenus, liens, performances, indexabilité, métadonnées. | Clarté documentaire, structuration, autorité, contenus accessibles, contexte exploitable. |
+| Mesure | Positionnement, impressions, clics, trafic, indexation. | Mentions, citations, visibilité dans les réponses, qualité des références et tests comparatifs. |
+| Niveau de stabilisation | Domaine établi, avec des évolutions permanentes. | Domaine émergent, pratiques et indicateurs encore hétérogènes. |
 
   Niveau de stabilisation Domaine établi, avec    Domaine émergent,
                           des évolutions          pratiques et
