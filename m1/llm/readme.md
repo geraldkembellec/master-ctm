@@ -504,39 +504,12 @@ le résultat dépend du contenu, de sa mise en forme, de l'extraction et
 de la tokenisation.
 
 ### 6.5. Tableau comparatif
-
-  -----------------------------------------------------------------------
-  Fichier           Format            Fonction          Ce qu'il ne
-                                      principale        garantit pas
-  ----------------- ----------------- ----------------- -----------------
-  `robots.txt`      Texte brut        Donner des        La sécurité, le
-                                      consignes aux     respect par tous
-                                      robots conformes. les robots ou
-                                                        l'absence
-                                                        d'indexation.
-
-  `sitemap.xml`     XML               Signaler un       L'exploration ou
-                                      ensemble d'URL et l'indexation
-                                      certaines         effective de
-                                      informations      toutes les URL.
-                                      associées.        
-
-  `llms.txt`        Markdown / texte  Proposer une      La lecture du
-                                      cartographie      fichier, son
-                                      éditoriale du     utilisation, la
-                                      site à des agents citation du site
-                                      et modèles de     ou une
-                                      langage.          amélioration
-                                                        mesurable de
-                                                        visibilité.
-
-  `llms-full.txt`   Généralement      Fournir une       Une conformité à
-                    texte ou Markdown documentation     une obligation
-                                      plus étendue      universelle ou
-                                      selon les choix   une prise en
-                                      du site.          charge par tous
-                                                        les modèles.
-  -----------------------------------------------------------------------
+| Fichier | Format | Fonction principale | Ce qu’il ne garantit pas |
+|---|---|---|---|
+| `robots.txt` | Texte brut | Donner des consignes aux robots conformes. | La sécurité, le respect par tous les robots ou l’absence d’indexation. |
+| `sitemap.xml` | XML | Signaler un ensemble d’URL et certaines informations associées. | L’exploration ou l’indexation effective de toutes les URL. |
+| `llms.txt` | Markdown / texte | Proposer une cartographie éditoriale du site à des agents et modèles de langage. | La lecture du fichier, son utilisation, la citation du site ou une amélioration mesurable de visibilité. |
+| `llms-full.txt` | Généralement texte ou Markdown | Fournir une documentation plus étendue selon les choix du site. | Une conformité à une obligation universelle ou une prise en charge par tous les modèles. |
 
 ## 7. Concevoir `llms.txt` comme un travail documentaire
 
