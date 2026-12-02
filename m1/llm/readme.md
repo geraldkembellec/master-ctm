@@ -269,30 +269,14 @@ peut avoir plusieurs appellations.
 
 Les identifiants pérennes et les référentiels d'autorité contribuent à
 lever ces ambiguïtés.
-
-  -----------------------------------------------------------------------
-  Référentiel                         Usage documentaire
-  ----------------------------------- -----------------------------------
-  Wikidata                            Base de connaissances structurée,
-                                      avec identifiants et relations
-                                      entre entités.
-
-  VIAF                                Regroupement de notices d'autorité
-                                      de bibliothèques nationales et
-                                      d'autres institutions.
-
-  IdRef                               Référentiel d'autorités de
-                                      l'enseignement supérieur et de la
-                                      recherche en France.
-
-  DBpedia                             Extraction structurée
-                                      d'informations issues notamment de
-                                      Wikipédia.
-
-  BnF                                 Notices d'autorité et identifiants
-                                      associés aux personnes,
-                                      collectivités, lieux et œuvres.
-  -----------------------------------------------------------------------
+| Référentiel | Usage documentaire |
+|---|---|
+| Wikidata | Base de connaissances structurée, avec identifiants et relations entre entités. |
+| VIAF | Regroupement de notices d’autorité de bibliothèques nationales et d’autres institutions. |
+| IdRef | Référentiel d’autorités de l’enseignement supérieur et de la recherche en France. |
+| DBpedia | Extraction structurée d’informations issues notamment de Wikipédia. |
+| BnF | Notices d’autorité et identifiants associés aux personnes, collectivités, lieux et œuvres. |
+ 
 
 L'identifiant permet de relier une mention locale à une entité décrite
 dans un référentiel. Il améliore la désambiguïsation et la réutilisation
