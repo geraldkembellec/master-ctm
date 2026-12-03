@@ -25,6 +25,7 @@ Les pratiques de recherche évoluent. Une requête adressée à un moteur peut d
 est réalisée en amont par le système.
 
 > ** [Selon Amazon :](https://aws.amazon.com/fr/what-is/retrieval-augmented-generation/ 'Définition par Amazon du RAG') **
+> 
 > Les défis connus des LLM incluent les suivants :
 >
 > * Présenter de **fausses informations** alors qu’il n’y a pas de réponse.
