@@ -198,16 +198,15 @@ Exemple JSON-LD pour une œuvre :
 </script>
 ```
 
-Cet exemple est illustratif : les valeurs doivent être vérifiées et
-adaptées à la ressource réelle. Il faut également choisir les propriétés
-et les types les plus appropriés au cas traité.
+Cet exemple est illustratif : les valeurs doivent être vérifiées et adaptées à la ressource réelle. Il faut également choisir les propriétéset les types les plus appropriés au cas traité.
 
 ### 4.3. Les référentiels d'autorité et la désambiguïsation
 
-Un nom de personne ou de lieu ne suffit pas toujours à identifier
-univoquement une entité. Plusieurs personnes peuvent porter le même nom
-; une personne peut être désignée par plusieurs formes de nom ; un lieu
-peut avoir plusieurs appellations.
+Un nom de personne ou de lieu ne suffit pas toujours à identifier univoquement une entité.
+
+- Plusieurs personnes peuvent porter le même nom ;
+- une personne peut être désignée par plusieurs formes de nom ;
+- un lieu peut avoir plusieurs appellations.
 
 Les identifiants pérennes et les référentiels d'autorité contribuent à
 lever ces ambiguïtés.
