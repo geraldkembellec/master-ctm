@@ -109,7 +109,7 @@ Ces étapes ne sont pas systématiquement réalisées par un seul composant ni d
 
 ### 4.1. Le HTML sémantique
 
-Le HTML fournit une structure (documentaire) interprétable par les navigateurs, les moteurs et les outils d'analyse. Les éléments sémantiques permettent d'expliciter le rôle des différentes parties d'une page.
+Le HTML fournit une structure (documentaire) interprétable par les navigateurs, les moteurs et les outils d'analyse. Les éléments sémantiques permettent d'expliciter le rôle des différentes parties (fragments / contenus) d'une page en utilisant les triplets sémantiques de description de ressource ([RDF](https://fr.wikipedia.org/wiki/Resource_Description_Framework 'Le Resource Description Framework est un modèle de données standardisé par le W3C pour décrire des ressources Web et échanger des données structurées sous forme de graphe')).
 
 | Élément HTML | Fonction sémantique habituelle |
 |---|---|
@@ -262,8 +262,7 @@ Les leviers documentaires et éditoriaux peuvent inclure :
 -   des données structurées cohérentes ;
 -   des identifiants d'autorité lorsque cela est pertinent ;
 -   des pages accessibles et techniquement exploitables ;
--   une cartographie éditoriale du site, par exemple au moyen d'un
-    fichier `llms.txt`.
+-   une cartographie éditoriale du site, par exemple au moyen d'un fichier `llms.txt`.
 
 ### 5.3. Comparaison synthétique
 
@@ -274,7 +273,6 @@ Les leviers documentaires et éditoriaux peuvent inclure :
 | Leviers | Architecture, contenus, liens, performances, indexabilité, métadonnées. | Clarté documentaire, structuration, autorité, contenus accessibles, contexte exploitable. |
 | Mesure | Positionnement, impressions, clics, trafic, indexation. | Mentions, citations, visibilité dans les réponses, qualité des références et tests comparatifs. |
 | Niveau de stabilisation | Domaine établi, avec des évolutions permanentes. | Domaine émergent, pratiques et indicateurs encore hétérogènes. |
-
 
 SEO et GEO sont complémentaires. Une page bien structurée, accessible,documentée et utile peut bénéficier aux deux approches, **sans qu'aucun résultat de visibilité ne soit garanti**.
 
@@ -308,9 +306,7 @@ Points importants :
 
 ### 6.2. `sitemap.xml` : un inventaire d'URL
 
-Un sitemap XML fournit aux moteurs des informations sur les URL d'un
-site. Il facilite la découverte des pages, notamment dans les sites
-volumineux ou dont le maillage interne est incomplet.
+Un sitemap XML fournit aux moteurs des informations sur les URL d'unsite. Il facilite la découverte des pages, notamment dans les sites volumineux ou dont le maillage interne est incomplet.
 
 Exemple :
 
@@ -339,19 +335,11 @@ Le sitemap :
 
 ### 6.3. `llms.txt` : une proposition de cartographie éditoriale
 
-Le fichier `llms.txt` est une proposition visant à fournir aux modèles
-de langage et aux agents une présentation concise et structurée d'un
-site. Il est rédigé en Markdown et placé à la racine du site, à
-l'adresse habituelle `/llms.txt`.
+Le fichier `llms.txt` est une proposition visant à fournir aux modèles de langage et aux agents une présentation concise et structurée d'un site. Il est rédigé en Markdown et placé à la racine du site, à l'adresse habituelle `/llms.txt`.
 
-La proposition a été initiée par **Jeremy Howard** et publiée le **3
-septembre 2024**. Une version 2 a été publiée le **10 août 2026**. Il
-s'agit d'une proposition communautaire, et non d'une norme ratifiée par
-le W3C ou l'IETF.
+La proposition a été initiée par **Jeremy Howard** et publiée le **3 septembre 2024**. Une version 2 a été publiée le **10 août 2026**. Il s'agit d'une proposition communautaire, et non d'une norme ratifiée par le W3C ou l'IETF.
 
-L'objectif est de fournir une carte éditoriale lisible : présenter le
-site, préciser son périmètre, organiser les ressources importantes et
-proposer des liens accompagnés de descriptions.
+L'objectif est de fournir une carte éditoriale lisible : présenter le site, préciser son périmètre, organiser les ressources importantes et proposer des liens accompagnés de descriptions.
 
 La structure générale de la proposition comprend :
 
@@ -389,22 +377,13 @@ Le site présente les activités scientifiques, les publications, les projets et
   : présentation des chercheurs, ingénieurs et personnels associés.
 ```
 
-Les noms de rubriques et les URL doivent correspondre à l'architecture
-réelle du site. Les URL absolues sont préférables dans un document
-destiné à être interprété hors de son contexte immédiat.
+Les noms de rubriques et les URL doivent correspondre à l'architecture réelle du site. Les URL absolues sont préférables dans un document destiné à être interprété hors de son contexte immédiat.
 
 ### 6.4. `llms-full.txt` et les versions Markdown des pages
 
-On rencontre également des fichiers nommés `llms-full.txt`, qui
-proposent généralement une version plus développée de la documentation
-ou du contenu d'un site. Cette appellation relève de conventions
-d'implémentation : elle ne doit pas être présentée comme une obligation
-universelle de la proposition `llms.txt`.
+On rencontre également des fichiers nommés `llms-full.txt`, qui proposent généralement une version plus développée de la documentation ou du contenu d'un site. Cette appellation relève de conventions d'implémentation : elle ne doit pas être présentée comme une obligation universelle de la proposition `llms.txt`.
 
-Certains sites mettent aussi à disposition des versions Markdown de
-leurs pages HTML. Cette pratique peut faciliter l'extraction de contenu
-par certains agents, mais son intérêt dépend des outils et des modalités
-d'accès utilisés.
+Certains sites mettent aussi à disposition des versions Markdown de leurs pages HTML (beaucoup plus rapides et à parcourir. Cette pratique peut faciliter l'extraction de contenu par certains agents, mais son intérêt dépend des outils et des modalités d'accès utilisés.
 
 _Markdown_ (mark -> 'balisage', down -> 'sans') est un langage de balisage léger. Il facilite la lecture humaine et la structuration de texte. 
 
