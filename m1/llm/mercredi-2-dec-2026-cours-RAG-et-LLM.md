@@ -8,7 +8,7 @@ modèles de langage et fichiers `llms.txt`.
 
 ------------------------------------------------------------------------
 
-## Objectifs pédagogiques
+## Introduction
 
 À l'issue de cette séance, vous devez être en mesure de :
 
@@ -24,7 +24,15 @@ modèles de langage et fichiers `llms.txt`.
 Les pratiques de recherche évoluent. Une requête adressée à un moteur peut désormais produire une réponse synthétique générée par un système d'IA, accompagnée de liens vers des sources. L'usager ne consulte donc pas nécessairement une liste de résultats avant de construire sa réponse : une partie du travail de sélection, de mise en relation et de synthèse
 est réalisée en amont par le système.
 
-Cette évolution modifie les conditions de découvrabilité des contenus, notamment pour les institutions patrimoniales et culturelles --- **GLAM** : *Galleries, Libraries, Archives, Museums* (galeries, bibliothèques, archives et musées).
+> **Selon Amazon : **
+> Les défis connus des LLM incluent les suivants :
+>
+>   - Présenter de **fausses informations** alors qu’il n’y a pas de réponse.
+    - Présenter des **informations obsolètes** ou **génériques** lorsque l’utilisateur attend une réponse *spécifique et actuelle*.
+    - Créer une réponse à partir de sources ne faisant pas **autorité**.
+    - Créer des **réponses inexactes en raison d’une confusion terminologique**, dans laquelle **différentes sources de formation utilisent la même terminologie pour parler de choses différentes**.
+
+Cette (r)évolution et ses défis modifient les conditions de **découvrabilité des contenus**, notamment pour les institutions patrimoniales et culturelles --- **GLAM** : *Galleries, Libraries, Archives, Museums* (galeries, bibliothèques, archives et musées).
 
 La question documentaire devient alors double :
 
