@@ -1,7 +1,7 @@
 
 # Du SEO au GEO : médiation documentaire et découvrabilité des contenus par les IA
 
-**Master 1 -- Culture et métiers du numérique (CTM)**\
+**Master 1 -- (CTM)**\
 **Séance : 2 décembre 2026**\
 **Thème :** structuration documentaire du Web, moteurs de recherche,
 modèles de langage et fichiers `llms.txt`.
