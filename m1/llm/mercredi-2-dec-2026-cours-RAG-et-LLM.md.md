@@ -111,29 +111,15 @@ Ces étapes ne sont pas systématiquement réalisées par un seul composant ni d
 
 Le HTML fournit une structure (documentaire) interprétable par les navigateurs, les moteurs et les outils d'analyse. Les éléments sémantiques permettent d'expliciter le rôle des différentes parties d'une page.
 
-  -----------------------------------------------------------------------
-  Élément HTML                        Fonction sémantique habituelle
-  ----------------------------------- -----------------------------------
-  `<header>`                          En-tête d'une page ou d'une partie
-                                      de page.
-
-  `<nav>`                             Ensemble de liens de navigation.
-
-  `<main>`                            Contenu principal du document.
-
-  `<article>`                         Contenu autonome pouvant être
-                                      compris ou réutilisé
-                                      indépendamment.
-
-  `<section>`                         Partie thématique d'un document,
-                                      généralement dotée d'un titre.
-
-  `<aside>`                           Contenu complémentaire ou
-                                      indirectement lié au contenu
-                                      principal.
-
-  `<footer>`                          Pied de page ou de section.
-  -----------------------------------------------------------------------
+| Élément HTML | Fonction sémantique habituelle |
+|---|---|
+| `<header>` | En-tête d'une page ou d'une partie de page. |
+| `<nav>` | Ensemble de liens de navigation. |
+| `<main>` | Contenu principal du document. |
+| `<article>` | Contenu autonome pouvant être compris ou réutilisé indépendamment. |
+| `<section>` | Partie thématique d'un document, généralement dotée d'un titre. |
+| `<aside>` | Contenu complémentaire ou indirectement lié au contenu principal. |
+| `<footer>` | Pied de page ou de section. |
 
 Exemple de structure HTML :
 
