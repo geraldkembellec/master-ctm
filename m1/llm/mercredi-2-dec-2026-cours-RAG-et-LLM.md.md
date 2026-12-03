@@ -161,21 +161,13 @@ Exemple de structure HTML :
 </html>
 ```
 
-Les balises sémantiques rendent la structure plus explicite. Elles ne
-suffisent toutefois pas à décrire complètement une œuvre, une personne,
-un événement ou une institution. Pour cela, il faut mobiliser des
-métadonnées et, lorsque c'est pertinent, des vocabulaires contrôlés.
+Les balises sémantiques rendent la structure plus explicite. Elles ne suffisent toutefois pas à décrire complètement une œuvre, une personne, un événement ou une institution. Pour cela, il faut mobiliser des métadonnées et, lorsque c'est pertinent, des vocabulaires contrôlés.
 
 ### 4.2. Les métadonnées structurées
 
-Les métadonnées décrivent les ressources à l'aide de propriétés et de
-valeurs : titre, auteur, date, type de document, sujet, lieu de
-conservation, identifiant, etc.
+Les métadonnées décrivent les ressources à l'aide de propriétés et de valeurs : titre, auteur, date, type de document, sujet, lieu de conservation, identifiant, etc.
 
-Des vocabulaires tels que **Schema.org** permettent d'exprimer ces
-informations dans une forme structurée. Les données peuvent être
-intégrées au HTML avec Microdata ou RDFa, ou exprimées au format
-JSON-LD.
+Des vocabulaires tels que **Schema.org** permettent d'exprimer ces informations dans une forme structurée. Les données peuvent être intégrées au HTML avec Microdata ou RDFa, ou exprimées au format JSON-LD.
 
 Exemple JSON-LD pour une œuvre :
 
@@ -219,10 +211,7 @@ lever ces ambiguïtés.
 | BnF | Notices d’autorité et identifiants associés aux personnes, collectivités, lieux et œuvres. |
  
 
-L'identifiant permet de relier une mention locale à une entité décrite
-dans un référentiel. Il améliore la désambiguïsation et la réutilisation
-des données, à condition que l'identification soit correcte et que les
-liens soient maintenus.
+L'identifiant permet de relier une mention locale à une entité décrite dans un référentiel. Il améliore la désambiguïsation et la réutilisation des données, à condition que l'identification soit correcte et que les liens soient maintenus.
 
 Exemple de propriété `sameAs` en JSON-LD :
 
@@ -238,17 +227,13 @@ Exemple de propriété `sameAs` en JSON-LD :
 }
 ```
 
-Les URI de cet exemple sont fictives et doivent être remplacées par les
-identifiants réellement vérifiés.
+Les URI de cet exemple sont fictives et doivent être remplacées par les identifiants réellement vérifiés.
 
 ## 5. SEO et GEO : deux logiques complémentaires
 
 ### 5.1. SEO
 
-Le **Search Engine Optimization** (SEO), ou optimisation pour les
-moteurs de recherche, regroupe les pratiques visant à améliorer
-l'exploration, l'indexation, la compréhension et la visibilité des pages
-dans les moteurs de recherche.
+Le **Search Engine Optimization** (SEO), ou optimisation pour les moteurs de recherche, regroupe les pratiques visant à améliorerl'exploration, l'indexation, la compréhension et la visibilité des pages dans les moteurs de recherche.
 
 Le SEO mobilise notamment :
 
@@ -265,13 +250,9 @@ de métadonnées.
 
 ### 5.2. GEO
 
-Le **Generative Engine Optimization** (GEO) désigne les pratiques visant
-à améliorer la présence, la compréhension et la reprise de contenus par
-des systèmes de recherche ou de réponse générative.
+Le **Generative Engine Optimization** (GEO) désigne les pratiques visant à améliorer la présence, la compréhension et la reprise de contenus pardes systèmes de recherche ou de réponse générative.
 
-Le terme recouvre des pratiques encore hétérogènes. Il n'existe pas une
-méthode unique, ni une garantie qu'une optimisation donnée conduira à
-une citation par un assistant.
+Le terme recouvre des pratiques encore émergentes et hétérogènes. Il n'existe pas une méthode unique, ni une garantie qu'une optimisation donnée conduira à une citation par un assistant.
 
 Les leviers documentaires et éditoriaux peuvent inclure :
 
@@ -285,6 +266,7 @@ Les leviers documentaires et éditoriaux peuvent inclure :
     fichier `llms.txt`.
 
 ### 5.3. Comparaison synthétique
+
 | Dimension | SEO | GEO |
 |---|---|---|
 | Finalité principale | Améliorer la visibilité dans les moteurs de recherche. | Favoriser la compréhension et la mobilisation des contenus par des systèmes génératifs. |
@@ -293,23 +275,14 @@ Les leviers documentaires et éditoriaux peuvent inclure :
 | Mesure | Positionnement, impressions, clics, trafic, indexation. | Mentions, citations, visibilité dans les réponses, qualité des références et tests comparatifs. |
 | Niveau de stabilisation | Domaine établi, avec des évolutions permanentes. | Domaine émergent, pratiques et indicateurs encore hétérogènes. |
 
-  Niveau de stabilisation Domaine établi, avec    Domaine émergent,
-                          des évolutions          pratiques et
-                          permanentes.            indicateurs encore
-                                                  hétérogènes.
-  -----------------------------------------------------------------------
 
-SEO et GEO sont complémentaires. Une page bien structurée, accessible,
-documentée et utile peut bénéficier aux deux approches, sans qu'aucun
-résultat de visibilité soit garanti.
+SEO et GEO sont complémentaires. Une page bien structurée, accessible,documentée et utile peut bénéficier aux deux approches, **sans qu'aucun résultat de visibilité ne soit garanti**.
 
 ## 6. Trois fichiers à distinguer : `robots.txt`, `sitemap.xml` et `llms.txt`
 
 ### 6.1. `robots.txt` : des consignes destinées aux robots
 
-Le fichier `robots.txt` est généralement placé à la racine d'un site. Il
-exprime des règles destinées aux robots qui respectent le protocole
-Robots Exclusion Protocol.
+Le fichier `robots.txt` est généralement placé à la racine d'un site. Il exprime des règles destinées aux robots qui respectent le protocole **Robots Exclusion Protocol**.
 
 Exemple :
 
@@ -326,16 +299,12 @@ Sitemap: https://www.exemple.fr/sitemap.xml
 
 Points importants :
 
--   `robots.txt` fournit des consignes aux robots ; il ne constitue pas
-    un mécanisme de sécurité ;
--   un robot malveillant ou non conforme peut ignorer ces consignes ;
--   interdire l'exploration d'une URL ne garantit pas que son existence
-    ne sera jamais connue ;
--   une page sensible doit être protégée par un véritable contrôle
-    d'accès, une authentification ou une configuration serveur adaptée ;
--   `robots.txt` ne constitue pas, à lui seul, un dispositif général de
-    refus d'entraînement ou d'utilisation des contenus par tous les
-    systèmes d'IA.
+-   `robots.txt` fournit des consignes aux robots ;
+-    Il ne constitue pas (du tout) un mécanisme de sécurité (rôle de [.htaccess](https://httpd.apache.org/docs/current/fr/howto/htaccess.html) );
+-   un scraper, un robot malveillant ou non conforme peut donc ignorer ces consignes ;
+-   interdire l'exploration d'une URL ne garantit pas que son existence sera jamais connue ;
+-   une page sensible doit être protégée par un véritable contrôle d'accès, une authentification ou une configuration serveur adaptée ;
+-   `robots.txt` ne constitue pas, à lui seul, un dispositif général de refus légal et technique d'entraînement ou d'utilisation des contenus par tous les systèmes d'IA.
 
 ### 6.2. `sitemap.xml` : un inventaire d'URL
 
