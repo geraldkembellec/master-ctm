@@ -37,33 +37,17 @@ Le travail porte à la fois sur la qualité des ressources Web et sur la médiat
 
 ### 2.1. Qu'est-ce qu'un LLM ?
 
-Un **large language model** (LLM), ou grand modèle de langage, est un
-modèle d'apprentissage automatique entraîné sur de grands corpus. Les
-LLM contemporains reposent généralement sur des réseaux de neurones de
-type Transformer. Ils traitent le texte sous forme de **tokens** et
-produisent une séquence en estimant, à chaque étape, les probabilités
-des tokens susceptibles de suivre le contexte fourni.
+Un _**large language model**_ (LLM), ou grand modèle de langage, est un modèle d'apprentissage automatique entraîné sur de grands corpus. Les LLM contemporains reposent généralement sur des réseaux de neurones de type Transformer. Ils traitent le texte sous forme de _**tokens**_ et produisent une séquence en estimant, à chaque étape, les probabilités des tokens susceptibles de suivre le contexte fourni.
 
-Dire qu'un LLM « fait des statistiques sur du texte » donne une première
-intuition, mais reste une simplification. Le modèle apprend des
-régularités linguistiques et des relations présentes dans ses données
-d'entraînement ; il ne consulte pas nécessairement une base documentaire
-et ne vérifie pas spontanément la vérité factuelle de chaque énoncé.
+Dire qu'un LLM « fait des statistiques linguistiques sur du texte » donne une première intuition, mais reste une simplification. Le modèle apprend des régularités linguistiques et des relations présentes dans ses données d'entraînement ; il ne consulte pas nécessairement une base documentaire et ne vérifie pas spontanément la vérité factuelle de chaque énoncé.
 
-La fluidité d'une réponse ne constitue donc pas une preuve de son
-exactitude.
+La fluidité d'une réponse ne constitue donc pas une preuve de son exactitude.
 
 ### 2.2. Les hallucinations
 
-Une **hallucination** désigne une production qui paraît cohérente, mais
-qui contient une information fausse, non étayée ou inventée : référence
-bibliographique inexistante, citation apocryphe, nom erroné, date
-incorrecte, relation abusive entre deux personnes ou deux concepts.
+Une **hallucination** désigne une production qui paraît cohérente, mais qui contient une information fausse, non étayée ou inventée : référence bibliographique inexistante, citation apocryphe, nom erroné, date incorrecte, relation abusive entre deux personnes ou deux concepts.
 
-Un modèle peut produire une réponse plausible lorsqu'il ne dispose pas
-d'une information suffisante. Le risque dépend notamment du modèle, de
-son paramétrage, des instructions, du contexte fourni et des mécanismes
-de vérification disponibles.
+Un modèle peut produire une réponse plausible lorsqu'il ne dispose pas d'une information suffisante. Le risque dépend notamment du modèle, de son paramétrage, des instructions, du contexte fourni et des mécanismes de vérification disponibles.
 
 La bonne pratique consiste à :
 
@@ -75,18 +59,14 @@ La bonne pratique consiste à :
 
 ### 2.3. Le RAG : génération augmentée par récupération
 
-Le **Retrieval-Augmented Generation** (RAG), ou génération augmentée par
-récupération, associe un modèle génératif à un mécanisme de recherche
-documentaire.
+Le **Retrieval-Augmented Generation** (RAG), ou génération augmentée par récupération, associe un modèle génératif à un mécanisme de recherche documentaire.
 
 Schématiquement :
 
 1.  une question est formulée ;
-2.  le système recherche des documents ou des passages pertinents dans
-    une collection ;
+2.  le système recherche des documents ou des passages pertinents dans une collection ;
 3.  les éléments récupérés sont ajoutés au contexte transmis au modèle ;
-4.  le modèle formule une réponse à partir de la question et des
-    éléments disponibles.
+4.  le modèle formule une réponse à partir de la question et des éléments disponibles.
 
 ``` text
 Question de l'utilisateur
@@ -123,20 +103,13 @@ Plusieurs opérations doivent être distinguées.
 | Récupération (*retrieval*) | Le système sélectionne des contenus en fonction d’une requête ou d’un besoin. | Quels documents ou passages sont pertinents ici ? |
 | Génération | Le modèle produit une réponse à partir du contexte disponible. | Comment formuler une réponse cohérente et utile ? |
 
-
-Ces étapes ne sont pas systématiquement réalisées par un seul composant
-ni dans un ordre identique. Un moteur de recherche, un assistant
-conversationnel et un agent autonome peuvent mobiliser des architectures
-différentes. Il faut donc éviter de présenter le fonctionnement de tous
-les systèmes d'IA comme un pipeline unique.
+Ces étapes ne sont pas systématiquement réalisées par un seul composant ni dans un ordre identique. Un moteur de recherche, un assistant conversationnel et un agent autonome peuvent mobiliser des architectures différentes. Il faut donc éviter de présenter le fonctionnement de tous les systèmes d'IA comme un *pipeline* unique.
 
 ## 4. Structurer les contenus : HTML sémantique et métadonnées
 
 ### 4.1. Le HTML sémantique
 
-Le HTML fournit une structure interprétable par les navigateurs, les
-moteurs et les outils d'analyse. Les éléments sémantiques permettent
-d'expliciter le rôle des différentes parties d'une page.
+Le HTML fournit une structure (documentaire) interprétable par les navigateurs, les moteurs et les outils d'analyse. Les éléments sémantiques permettent d'expliciter le rôle des différentes parties d'une page.
 
   -----------------------------------------------------------------------
   Élément HTML                        Fonction sémantique habituelle
