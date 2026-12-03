@@ -406,12 +406,9 @@ leurs pages HTML. Cette pratique peut faciliter l'extraction de contenu
 par certains agents, mais son intérêt dépend des outils et des modalités
 d'accès utilisés.
 
-Markdown est un langage de balisage léger. Il facilite la lecture
-humaine et la structuration de texte. Il n'existe cependant pas de règle
-générale selon laquelle un fichier Markdown consommerait
-systématiquement dix fois moins de tokens qu'un document HTML ou PDF :
-le résultat dépend du contenu, de sa mise en forme, de l'extraction et
-de la tokenisation.
+_Markdown_ (mark -> 'balisage', down -> 'sans') est un langage de balisage léger. Il facilite la lecture humaine et la structuration de texte. 
+
+Par rapport aux IA et en particulier à _Claude_ son usage par rapport aux pdf, docx est beaucoup plus économique en jetons (*tokens*) le résultat dépend cependant du contenu, de sa mise en forme, de l'extraction et segmentation pour évaluer fiablement la tokenisation.
 
 ### 6.5. Tableau comparatif
 | Fichier | Format | Fonction principale | Ce qu’il ne garantit pas |
@@ -423,15 +420,11 @@ de la tokenisation.
 
 ## 7. Concevoir `llms.txt` comme un travail documentaire
 
-La création d'un fichier `llms.txt` relève d'abord d'un travail de
-sélection, de description et d'organisation. Il ne s'agit pas seulement
-de produire un fichier technique.
+La création d'un fichier `llms.txt` relève d'abord d'un travail de sélection, de description et d'organisation. Il ne s'agit pas seulementde produire un fichier technique. C'est un travail résolument documentaire en plus de technique.
 
 ### 7.1. Définir le périmètre
 
-Le fichier doit décrire le site concerné. Il ne s'agit pas de dresser un
-inventaire général du Web ou de documenter des ressources externes sans
-rapport avec le site.
+Le fichier doit décrire le site concerné. Il ne s'agit pas de dresser un inventaire général du site Web ou de documenter des ressources externes sans rapport avec le site.
 
 Il faut déterminer :
 
@@ -445,15 +438,9 @@ Il faut déterminer :
 
 ### 7.2. Sélectionner les ressources
 
-Une page Web peut contenir de nombreux éléments : navigation, pied de
-page, contenus secondaires, scripts, bandeaux, éléments dynamiques. Une
-cartographie éditoriale vise à identifier les ressources qui
-représentent le mieux le site et à les hiérarchiser.
+Une page Web peut contenir de nombreux éléments : navigation, pied de page, contenus secondaires, scripts, bandeaux, éléments dynamiques. Une cartographie éditoriale vise à identifier les ressources qui représentent le mieux le site et à les hiérarchiser.
 
-Cette sélection suppose une expertise humaine. La personne qui connaît
-les collections, les fonds, les disciplines ou les missions de
-l'institution est en mesure d'expliciter les priorités éditoriales et
-scientifiques.
+Cette sélection suppose une expertise humaine. La personne qui connaît les collections, les fonds, les disciplines ou les missions de l'institution est en mesure d'expliciter les priorités éditoriales et scientifiques.
 
 ### 7.3. Décrire et hiérarchiser
 
@@ -472,9 +459,7 @@ Exemple :
   : modalités d'accès, de reproduction et de consultation des documents.
 ```
 
-Une description utile indique ce que contient la ressource et ce qui la
-distingue. Les formulations vagues (« page importante », « en savoir
-plus », « cliquez ici ») apportent peu d'information.
+Une description utile indique ce que contient la ressource et ce qui la distingue. Les formulations vagues (« page importante », « en savoir plus », « cliquez ici ») apportent peu d'information.
 
 ### 7.4. Vérifier et maintenir
 
@@ -488,32 +473,24 @@ Avant publication, il convient de vérifier :
 6.  que le fichier est actualisé lorsque l'architecture ou les contenus
     évoluent.
 
-La cartographie doit être considérée comme un document vivant, soumis à
-une maintenance éditoriale.
+La cartographie doit être considérée comme un document vivant, soumis à une maintenance éditoriale constante.
 
 ## 8. Limites et précautions autour de `llms.txt`
 
-La présence d'un fichier `llms.txt` ne signifie pas qu'un modèle de
-langage va nécessairement le découvrir, le consulter ou l'utiliser.
+La présence d'un fichier `llms.txt` ne signifie pas qu'un modèle de langage va nécessairement le découvrir, le consulter ou l'utiliser.
 
 Il faut distinguer plusieurs niveaux :
 
-1.  **Disponibilité :** le fichier existe et peut être consulté à une
-    URL publique.
-2.  **Découverte :** un agent ou un outil identifie l'existence du
-    fichier.
+1.  **Disponibilité :** le fichier existe et peut être consulté à une URL publique.
+2.  **Découverte :** un agent ou un outil identifie l'existence du fichier.
 3.  **Lecture :** le système récupère effectivement son contenu.
-4.  **Prise en compte :** le système utilise les indications et les
-    liens proposés.
-5.  **Interprétation :** le système comprend correctement les
-    informations.
-6.  **Réutilisation :** le système cite, résume ou mobilise les
-    ressources dans une réponse.
+4.  **Prise en compte :** le système utilise les indications et les liens proposés.
+5.  **Interprétation :** le système comprend correctement lesinformations.
+6.  **Réutilisation :** le système cite, résume ou mobilise les ressources dans une réponse.
 
-Aucun de ces niveaux ne découle automatiquement du précédent. Les
-systèmes ne prennent pas tous en charge `llms.txt`, et les pratiques
-évoluent. La proposition ne garantit ni un meilleur classement, ni
-davantage de citations, ni une diminution des hallucinations.
+Aucun de ces niveaux ne découle automatiquement du précédent. Lessystèmes ne prennent pas tous en charge `llms.txt`, et les pratiques évoluent. La proposition ne garantit ni un meilleur classement, ni davantage de citations, ni une diminution des hallucinations.
+
+Il prépare, **à l'heure actuelle**, une possibilité de réception dédiées aux IA génératives
 
 `llms.txt` ne remplace donc pas :
 
@@ -526,66 +503,36 @@ davantage de citations, ni une diminution des hallucinations.
 -   le travail de qualité éditoriale et documentaire.
 
 Le fichier peut contribuer à expliciter la vision éditoriale d'un site.
-Il ne constitue pas un mécanisme de contrôle sur les réponses produites
-par les modèles.
+Il ne constitue pas un mécanisme de contrôle sur les réponses produites par les modèles.
 
 ## 9. Repères d'histoire des sciences : Alan Turing et Enigma
 
 ### 9.1. Alan Turing
 
-**Alan Mathison Turing (1912-1954)** est un mathématicien et logicien
-britannique. Ses travaux ont profondément marqué les fondements
-théoriques de l'informatique.
+**Alan Mathison Turing (1912-1954)** est un mathématicien et logicien britannique. Ses travaux ont profondément marqué les fondements théoriques de l'informatique.
 
-En 1936, dans son article *On Computable Numbers, with an Application to
-the Entscheidungsproblem*, il formalise le modèle abstrait aujourd'hui
-appelé **machine de Turing**. Ce modèle permet de raisonner sur la
-calculabilité et les limites du calcul mécanique.
+En 1936, dans son article *On Computable Numbers, with an Application to the Entscheidungsproblem*, il formalise le modèle abstrait aujourd'hui appelé **machine de Turing**. Ce modèle permet de raisonner sur la calculabilité et les limites du calcul mécanique.
 
-En 1950, dans l'article *Computing Machinery and Intelligence*, il
-propose le jeu de l'imitation, devenu connu sous le nom de **test de
-Turing**. Il s'agit d'une expérience de pensée portant sur la capacité
-d'une machine à soutenir un échange conversationnel qui ne serait pas
-distinguable, dans certaines conditions, de celui d'un humain.
+En 1950, dans l'article *Computing Machinery and Intelligence*, il propose le jeu de l'imitation, devenu connu sous le nom de **test de Turing**. Il s'agit d'une expérience de pensée portant sur la capacité d'une machine à soutenir un échange conversationnel qui ne serait pas distinguable, dans certaines conditions, de celui d'un humain.
 
-Turing est une figure majeure de l'histoire de l'informatique et des
-réflexions sur l'intelligence artificielle. Il n'a toutefois pas inventé
-à lui seul l'intelligence artificielle, domaine constitué
-progressivement par des travaux collectifs.
+Turing est une figure majeure de l'histoire de l'informatique et des réflexions sur l'intelligence artificielle. 
 
 ### 9.2. Enigma : une histoire collective de la cryptanalyse
 
-La machine **Enigma** est une machine électromécanique de chiffrement
-développée en Allemagne à partir de dispositifs antérieurs. Elle a été
-utilisée par les forces armées allemandes pendant la Seconde Guerre
-mondiale.
+La machine **Enigma** est une machine électromécanique de chiffrement développée en Allemagne à partir de dispositifs antérieurs. Elle a été utilisée par les forces armées allemandes pendant la Seconde Guerre mondiale.
 
-La cryptanalyse d'Enigma ne peut pas être attribuée à Turing seul :
+La cryptanalyse et le décodage d'Enigma :
 
--   des cryptologues polonais, notamment **Marian Rejewski**, avaient
-    déjà réalisé des avancées décisives dans les années 1930 ;
--   en juillet 1939, les Polonais ont partagé avec les Britanniques et
-    les Français des résultats, des méthodes et des éléments techniques
-    essentiels ;
--   à Bletchley Park, les équipes britanniques ont poursuivi et
-    développé les méthodes de décryptement ;
--   Alan Turing a joué un rôle important dans la conception de la Bombe
-    britannique, avec notamment Gordon Welchman et de nombreux autres
-    collaborateurs.
+-   Turing et des cryptologues polonais, notamment **Marian Rejewski**, ont participé à son décodage ;
+-   Alan Turing a joué un rôle important dans la conception de la Bombe britannique, avec notamment Gordon Welchman et de nombreux autres collaborateurs.
 
-La **Bombe britannique** était une machine électromécanique conçue pour
-accélérer la recherche de réglages possibles d'Enigma à partir
-d'hypothèses cryptanalytiques. Elle prolongeait des travaux polonais
-antérieurs, notamment ceux de la *bomba kryptologiczna*.
-
-Il faut donc parler d'un effort collectif, international et cumulatif,
-plutôt que d'une invention individuelle attribuée à Turing.
+La **Bombe britannique** était une machine électromécanique conçue pour accélérer la recherche de réglages possibles d'Enigma à partir d'hypothèses cryptanalytiques. Elle prolongeait des travaux polonais antérieurs, notamment ceux de la *bomba kryptologiczna*.
 
 ### 9.3. Les machines à oracle
 
-Dans les travaux théoriques de Turing, la notion de **machine à oracle** apparaît dans le cadre de la calculabilité. Une machine à oracle est un modèle abstrait doté d'un accès à un oracle, c'est-à-dire à une source qui fournit des réponses à certaines questions, sans que le fonctionnement interne de cette source soit nécessairement modélisé.
+Dans les travaux théoriques de Turing, la notion de **machine à oracle** apparaît dans le cadre de la calculabilité. Une **machine à oracle** est un _modèle abstrait_ doté d'un _accès à un oracle_, c'est-à-dire à une **source externe** au programme qui fournit des réponses à certaines questions, sans que le fonctionnement interne de cette source soit nécessairement modélisé.
 
-Cette notion mathématique ne doit pas être confondue avec un assistant conversationnel, un moteur de recherche ou un système RAG. La comparaison peut être utilisée comme analogie pédagogique --- un système peut solliciter une ressource extérieure --- mais elle ne constitue pas une équivalence technique.
+Cette notion mathématique ne doit pas être confondue avec un assistant conversationnel, un moteur de recherche ou un système RAG. La comparaison peut être utilisée comme analogie : un système peut solliciter une ressource extérieure, mais elle ne constitue pas une équivalence technique.
 
 ## 10. Repères historiques : la Pythie et l'oracle de Delphes
 
@@ -596,8 +543,9 @@ Des individus et des cités consultaient le sanctuaire sur des questions personn
 
 La Pythie était une officiante institutionnelle au sein d'un sanctuaire majeur du monde grec. Les modalités précises de son état rituel et de la production des réponses font l'objet de discussions historiques.
 
-L'analogie avec les systèmes d'IA doit rester prudente. Une réponse ambiguë peut appeler une interprétation ; toutefois, l'oracle antique s'inscrivait dans un dispositif religieux et politique, tandis qu'un LLM repose sur une architecture computationnelle et des mécanismes
-statistiques. La comparaison porte sur la réception et l'interprétation des réponses, pas sur l'identité des mécanismes.
+Analogie avec les systèmes d'IA. 
+Une réponse ambiguë peut appeler une interprétation ; 
+Toutefois, l'oracle antique s'inscrivait dans un dispositif religieux et politique, tandis qu'un LLM repose sur une architecture computationnelle et des mécanismes statistiques. La comparaison porte sur la réception et l'interprétation des réponses, pas sur l'identité des mécanismes.
 
 ## 11. Le rôle de l'expertise documentaire
 
@@ -611,18 +559,11 @@ La découvrabilité des contenus par les systèmes automatisés dépend de plusi
 | Cartographie éditoriale | Présenter les rubriques et les ressources prioritaires du site. | `llms.txt`, documentation éditoriale. |
 | Qualité et maintenance | Contrôler les liens, les contenus, les métadonnées et les mises à jour. | Vérification périodique, gouvernance documentaire. |
 
-Le rôle des professionnels de l'information se situe à l'intersection de
-la documentation, de l'éditorial, de la structuration des données et de
-la médiation numérique.
+Le rôle des professionnels de l'information se situe à l'intersection de la documentation, de l'éditorial, de la structuration des données et de la médiation numérique.
 
-La conception d'un site ne consiste pas uniquement à produire des pages
-visuellement satisfaisantes. Elle suppose de rendre les contenus
-identifiables, structurés, accessibles, contextualisés et maintenables.
+La conception d'un site ne consiste pas uniquement à produire des pages visuellement satisfaisantes. Elle suppose de rendre les contenus identifiables, structurés, accessibles, contextualisés et maintenables.
 
-On peut ainsi considérer `llms.txt` comme une forme de **scénographie
-documentaire** : le site est présenté, organisé et hiérarchisé à travers
-un document qui explicite les ressources jugées essentielles. Cette
-scénographie complète les métadonnées et la structure des pages ; elle
+On peut ainsi considérer `llms.txt` comme une forme de **scénographie documentaire** : le site est présenté, organisé et hiérarchisé à travers un document qui explicite les ressources jugées essentielles. Cette scénographie complète les métadonnées et la structure des pages ; elle
 ne s'y substitue pas.
 
 ## 12. À retenir
@@ -643,12 +584,9 @@ ne s'y substitue pas.
 
 ### Consigne
 
-Choisissez un site institutionnel, culturel, patrimonial ou
-scientifique. À partir de son architecture réelle, concevez une première
-version de son fichier `llms.txt`.
+Choisissez un site institutionnel, culturel, patrimonial ouscientifique. À partir de son architecture réelle, concevez une première version de son fichier `llms.txt`.
 
-Vous devez produire un fichier texte en Markdown qui présente le site et
-oriente un agent vers ses principales ressources.
+Vous devez produire un fichier texte en Markdown qui présente le site et oriente un agent vers ses principales ressources.
 
 ### Étapes de travail
 
@@ -724,13 +662,11 @@ Courte description du site, de ses publics et des types de ressources proposés.
 
 -   Alan Turing. "*On Computable Numbers, with an Application to the
     Entscheidungsproblem*" (1936).
--   Alan Turing. "Computing Machinery and Intelligence" (1950).
--   The Alan Turing Internet Scrapbook. [Documents sur le décryptement d'Enigma](https://www.turing.org.uk/sources/nov39.html).
--   National Archives and Records Administration (États-Unis). Lee A. Gladwin, "Alan Turing, Enigma, and the Breaking of German Machine Ciphers in World War II." [Article PDF](https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf).
--   Agence polonaise de renseignement. [Enigma decryption](https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html).
+-   Alan Turing. "*Computing Machinery and Intelligence*" (1950).
+-   *The Alan Turing Internet Scrapboo*k. [Documents sur le décryptement d'Enigma](https://www.turing.org.uk/sources/nov39.html).
+-   *National Archives and Records Administration* (États-Unis). Lee A. Gladwin, "*Alan Turing, Enigma, and the Breaking of German Machine Ciphers in World War II*." [Article PDF](https://www.archives.gov/files/publications/prologue/1997/fall/turing.pdf).
+-   Agence polonaise de renseignement. [*Enigma decryption*](https://aw.gov.pl/en/history/enigma-decryption/183,Enigma-decryption.html).
 
 ### Delphes
 
 -   Ministère grec de la Culture. [Site archéologique de Delphes](https://delphi.culture.gr/).
-
-------------------------------------------------------------------------
